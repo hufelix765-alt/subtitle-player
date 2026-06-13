@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>英语练习大全 — Felix</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/learn.css" />
+  </head>
+  <body class="eng-practice-page">
+    <div class="ep-shell">
+      <a class="ep-back" href="index.html">← 返回首页</a>
+
+      <header class="ep-top">
+        <div class="ep-progress-track" aria-hidden="true">
+          <div class="ep-progress-fill" id="epProgressFill"></div>
+        </div>
+        <div class="ep-top-row">
+          <span class="ep-lesson-title">中译英 · 逐词键盘输入</span>
+          <span class="ep-counter" id="epCounter">第 1 题 / 共 0 题</span>
+        </div>
+        <div class="ep-streak" id="epStreak" aria-live="polite">连对 0</div>
+      </header>
+
+      <section class="ep-prev" id="epPrev" hidden>
+        <p class="ep-prev-label">上一题</p>
+        <p class="ep-prev-en" id="epPrevEn"></p>
+        <p class="ep-prev-pill" id="epPrevZh"></p>
+      </section>
+
+      <main class="ep-main">
+        <p class="ep-zh" id="epZh">——</p>
+
+        <div class="ep-type-mode" id="epTypeMode">
+          <p class="ep-slots-label">
+            请<strong>按顺序在每个格子用键盘输入</strong>一词（Tab 切换；大小写与缩写需与常用写法一致）：
+          </p>
+          <div class="ep-input-row" id="epInputRow" role="group" aria-label="逐词英文输入"></div>
+        </div>
+
+        <section class="ep-wordix-panel" aria-labelledby="epWordixH">
+          <h2 class="ep-wordix-h" id="epWordixH">词语解析</h2>
+          <div class="ep-wordix-list" id="epWordIx"></div>
+        </section>
+
+        <section class="ep-grammar" aria-labelledby="epGrammarH">
+          <h2 class="ep-grammar-h" id="epGrammarH">语法对应</h2>
+          <ul class="ep-grammar-list" id="epGrammarList"></ul>
+        </section>
+
+        <p class="ep-feedback" id="epFeedback" aria-live="polite"></p>
+
+        <div class="ep-actions">
+          <button type="button" class="ep-btn ep-btn--ghost" id="epCheck">检查</button>
+          <button type="button" class="ep-btn" id="epNext" disabled>下一题</button>
+        </div>
+      </main>
+
+      <p class="ep-foot-hint">
+        系统语法图解请打开 <a href="grammar.html">语法学习</a>（可加图、改标题）；单课 L1–L61 见
+        <a href="grammar-lessons-index.html">单课目录</a>。
+      </p>
+    </div>
+    <script src="js/english-practice-data.js"></script>
+    <script src="js/english-practice.js"></script>
+  </body>
+</html>

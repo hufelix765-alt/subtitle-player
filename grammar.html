@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>语法学习 — Felix</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/learn.css" />
+  </head>
+  <body class="learn-page learn-page--grammar-charts">
+    <div class="learn-shell learn-shell--grammar-charts">
+      <a class="learn-back" href="index.html">← 返回首页</a>
+      <h1>语法学习</h1>
+      <p class="learn-lead grammar-charts-lead">
+        本页为「大图图解」精读：下列各块对应一张总览图（标题可随教材自行剪辑）。请将截图放入
+        <code>img/grammar/</code>，文件名与
+        <code>js/grammar-charts-data.js</code> 中配置一致；若要加第 8 张及以后，只需在该文件数组末尾追加一项并放入图片。
+      </p>
+      <p class="grammar-charts-subnav">
+        <a href="grammar-lessons-index.html">需要原先 L1–L61 单课练习时点此进入</a>
+      </p>
+      <div id="grammarChartsMount" class="grammar-charts-root" aria-label="语法图解"></div>
+    </div>
+    <script src="js/grammar-charts-data.js"></script>
+    <script src="js/grammar-charts-app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L1–L61 单课目录 — Felix</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/learn.css" />
+  </head>
+  <body class="learn-page">
+    <div class="learn-shell learn-shell--grammar">
+      <a class="learn-back" href="grammar.html">← 返回语法图解</a>
+      <h1>L1–L61 单课练习（原目录）</h1>
+      <p class="learn-lead">
+        以下为原先「五段路径」单课入口：每课含例句、成分练习与规则分析。主「语法学习」页已改为图解大图；需要单课时可在此打开。
+      </p>
+      <div class="grammar-index-sections" id="grammarIndex" aria-label="语法课程目录"></div>
+    </div>
+    <script src="js/grammar-lesson-title-ex.js"></script>
+    <script src="js/grammar-lessons-data.js"></script>
+    <script>
+      (function () {
+        var L = window.FELIX_GRAMMAR_LESSONS;
+        var mount = document.getElementById("grammarIndex");
+        if (!mount || !L) return;
+
+        var BLOCKS = [
+          { h: "入门：代词、名词、疑问与回答（L1–L15）", from: 1, to: 15 },
+          { h: "介词、连词、存在句与动词基础（L16–L32）", from: 16, to: 32 },
+          { h: "系动词、情态、非谓语与副词（L33–L46）", from: 33, to: 46 },
+          { h: "时态、被动与关系词（L47–L53）", from: 47, to: 53 },
+          { h: "名词性从句、定语从句、状语与简化（L54–L61）", from: 54, to: 61 },
+        ];
+
+        BLOCKS.forEach(function (blk) {
+          var sec = document.createElement("section");
+          sec.className = "grammar-index-block";
+          var h2 = document.createElement("h2");
+          h2.textContent = blk.h;
+          sec.appendChild(h2);
+          var cloud = document.createElement("div");
+          cloud.className = "grammar-pill-cloud";
+          for (var i = blk.from; i <= blk.to; i++) {
+            var row = L[i];
+            var a = document.createElement("a");
+            a.className = "grammar-pill";
+            a.href = "grammar-lesson.html?n=" + i;
+            a.textContent =
+              "L" + i + " · " + (row && row.title ? row.title : "Lesson " + i);
+            cloud.appendChild(a);
+          }
+          sec.appendChild(cloud);
+          mount.appendChild(sec);
+        });
+      })();
+    </script>
+  </body>
+</html>

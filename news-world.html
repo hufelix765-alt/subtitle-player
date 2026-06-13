@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>国际时事 — Felix</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/news-hub.css" />
+  </head>
+  <body class="news-hub news-hub--intl-qi">
+    <a class="news-hub-back news-qi-back" href="index.html">← 返回首页</a>
+    <h1 class="news-qi-title">国际时事</h1>
+    <p class="news-qi-lead">
+      左侧订阅源（含美国际相关 RSS），中间列表约每 <strong>2 小时</strong> 尝试刷新；右侧为摘要预览，需要全文请点「阅读原文」。
+    </p>
+
+    <div class="news-qi-grid">
+      <aside class="news-qi-side" id="intlSubList" aria-label="订阅源"></aside>
+      <section class="news-qi-mid" aria-label="文章列表">
+        <div class="news-qi-mid-head">
+          <span id="intlFeedTitle">—</span>
+          <span class="news-qi-muted" id="intlFeedCount"></span>
+        </div>
+        <p class="news-hub-status" id="intlStatus"></p>
+        <div class="news-qi-list" id="intlArticleList"></div>
+        <p class="news-hub-updated" id="intlUpdated"></p>
+      </section>
+      <aside class="news-qi-preview" aria-label="摘要预览">
+        <div class="news-qi-preview-head">摘要 / 预览</div>
+        <p class="news-qi-preview-placeholder" id="intlPreviewEmpty">
+          请在中间列表点击一条新闻。
+        </p>
+        <article id="intlPreviewBody" hidden>
+          <h2 class="news-qi-preview-title" id="intlPreviewTitle"></h2>
+          <time class="news-qi-preview-time" id="intlPreviewTime"></time>
+          <div class="news-qi-preview-text" id="intlPreviewText"></div>
+          <a
+            class="news-qi-preview-link"
+            id="intlPreviewGo"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            >阅读原文 →</a
+          >
+        </article>
+      </aside>
+    </div>
+
+    <script src="js/news-feed.js"></script>
+    <script src="js/news-intl-three.js"></script>
+  </body>
+</html>

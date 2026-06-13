@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>国内热点 — Felix</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/news-hub.css" />
+  </head>
+  <body class="news-hub news-hub--cn-reader news-hub--cn-instant" data-news-region="cn">
+    <div class="news-reader-shell">
+      <aside class="news-sidebar news-sidebar--cn-hot" id="newsCnHotSidebar" aria-label="热点来源"></aside>
+      <div class="news-main news-main--cn">
+        <a class="news-hub-back" href="index.html">← 返回首页</a>
+        <h1>国内热点</h1>
+        <p class="news-file-warn" id="newsFileWarn" hidden>
+          <strong>为什么没新闻？</strong>你是用「双击 HTML」打开的，地址栏里是
+          <code>file:///...</code>。这种模式下浏览器<strong>禁止</strong>页面去访问外网的 RSS
+          与代理，所以列表会一直空白。<strong>正确做法：</strong>在
+          <code>web</code> 文件夹里<strong>双击运行</strong>
+          <code>start-local-server.bat</code>，等出现提示后，在浏览器里打开
+          <code>http://127.0.0.1:8765/news-china.html</code>（必须是
+          <code>http</code> 开头）。若已安装 Node，也可在终端进入
+          <code>web</code> 后执行 <code>npx --yes serve .</code>，用终端里显示的 http 地址打开本页。
+        </p>
+        <p class="news-hub-lead">
+          「热点」视图下为各平台榜单式卡片（约每 2 小时刷新）；其他分类仍为中新网 RSS
+          列表。左侧可快速定位到对应平台卡片。
+        </p>
+
+        <p class="news-hub-pick-title">选择关注类别</p>
+        <div class="news-hub-grid" id="newsCatPicker"></div>
+        <button type="button" class="news-hub-apply" id="newsApply">
+          保存选择并刷新列表
+        </button>
+
+        <div id="cnHotDashboard" class="cn-hot-dashboard" hidden></div>
+
+        <div id="newsClassicBlock" class="news-classic-block">
+          <p class="news-hub-pick-title">当前浏览</p>
+          <div class="news-hub-tabs" id="newsTabs"></div>
+          <p class="news-hub-status" id="newsStatus"></p>
+          <ul class="news-hub-list" id="newsList"></ul>
+          <p class="news-hub-updated" id="newsUpdated"></p>
+        </div>
+      </div>
+    </div>
+    <script src="js/news-feed.js"></script>
+    <script src="js/news-hub.js"></script>
+  </body>
+</html>

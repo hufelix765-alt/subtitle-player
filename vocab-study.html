@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>四六级 · 专八单词 — Felix</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/learn.css" />
+  </head>
+  <body class="learn-page">
+    <div class="learn-shell">
+      <a class="learn-back" href="index.html">← 返回首页</a>
+      <h1>四六级 · 专八单词背诵</h1>
+      <p class="learn-lead">
+        百词斩式四选一：看英文选中文释义；音标下为例句，再点「朗读单词」。词典区可切换简明、牛津、新牛津、韦氏，并显示词性、原形、过去式、动名词等字段与例句。
+      </p>
+
+      <div class="learn-vocab-head">
+        <span style="font-size: 0.82rem; color: #94a3b8">考试：</span>
+        <div id="vocabChips"></div>
+      </div>
+      <div class="learn-vocab-head">
+        <span style="font-size: 0.82rem; color: #94a3b8">主题：</span>
+        <div id="vocabSubchips"></div>
+      </div>
+      <p id="vocabStat" style="margin: 0 0 0.75rem; font-size: 0.8rem; color: #64748b"></p>
+
+      <div class="learn-vocab-card">
+        <div class="learn-vocab-word-row">
+          <span class="learn-vocab-word" id="vocabWord">word</span>
+          <span class="learn-vocab-ipa" id="vocabIpa"></span>
+        </div>
+        <p class="learn-vocab-sentence" id="vocabSentence"></p>
+        <div class="learn-vocab-toolbar">
+          <button type="button" class="learn-btn" id="vocabSpeak">朗读单词</button>
+        </div>
+        <section class="learn-vocab-parse" id="vocabParse" aria-label="词语解析" aria-live="polite"></section>
+        <p class="learn-vocab-prompt">选出与上方英文最匹配的一项（中文）：</p>
+        <div class="learn-vocab-choices" id="vocabChoices"></div>
+        <p class="learn-vocab-feedback" id="vocabFeedback" aria-live="polite"></p>
+        <div class="learn-vocab-dict-tabs" id="vocabTabs"></div>
+        <div class="learn-vocab-dict-body" id="vocabDictBody"></div>
+        <div class="learn-vocab-ext" id="vocabExt"></div>
+        <div class="learn-vocab-actions learn-vocab-actions--after learn-vocab-nav">
+          <button type="button" class="learn-btn learn-btn--ghost" id="vocabNext" disabled>下一题</button>
+          <button type="button" class="learn-vocab-prev" id="vocabPrev" disabled>上一题</button>
+        </div>
+      </div>
+    </div>
+    <script src="js/vocab-data.js"></script>
+    <script src="js/vocab-app.js"></script>
+  </body>
+</html>
